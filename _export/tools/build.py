@@ -116,7 +116,6 @@ for a in J('academy'):
 
 # Static images
 I = dict(
-    logo=img('2023/12/cropped-Favicon.png', 'images/logo-mark.png'),
     wordmark=img('2023/12/tipt_logo_3-e1702988500625.png', 'images/tipt-logo.png'),
     tanya=img('2026/06/Tanya.jpg', 'images/tanya-hallett-with-mic.jpg'),
     tanya_stage=img('2025/08/Tanya-Services_.jpg', 'images/tanya-speaking-defence-connect.jpg'),
@@ -211,8 +210,7 @@ def header(path, active):
 <header class="site-header">
   <div class="container header-inner">
     <a href="{p}index.html" class="logo">
-      <img src="{p}{I['logo']}" alt="" class="logo-mark" width="40" height="40">
-      TIPT
+      <img src="{p}{I['wordmark']}" alt="TIPT, Trauma Informed Practice Training" class="logo-wordmark" {wh(I['wordmark'])}>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
       <span></span><span></span><span></span>
@@ -274,8 +272,7 @@ def footer(path, with_newsletter=True):
   <div class="container footer-grid">
     <div class="footer-brand">
       <a href="{p}index.html" class="logo">
-        <img src="{p}{I['logo']}" alt="" class="logo-mark" width="40" height="40">
-        TIPT
+        <img src="{p}{I['wordmark']}" alt="TIPT, Trauma Informed Practice Training" class="logo-wordmark" {wh(I['wordmark'])}>
       </a>
       <p>Trauma Informed Practice Training. Building psychologically safe, inclusive and resilient workplaces through training, consulting and keynote speaking.</p>
     </div>

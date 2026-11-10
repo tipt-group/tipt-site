@@ -203,3 +203,10 @@
 @media (max-width: 640px) {
   .footer-acknowledgement { flex-direction: column; align-items: flex-start; }
 }
+
+/* TIPT wordmark (images/tipt-logo.png, 317x115 with its own white background) */
+.logo-wordmark { height: 48px; width: auto; }
+.site-footer .logo-wordmark { height: 56px; border-radius: 2px; }
+@media (max-width: 640px) {
+  .logo-wordmark { height: 40px; }
+}
