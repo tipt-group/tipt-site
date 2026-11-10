@@ -1,0 +1,8 @@
+TITLE: Thank You - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+ARTICLE:PUBLISHED_TIME: 2024-01-18T14:28:11+08:00
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h2: Thank you for your contact form submission
+p: We'll get back to you very soon!
+p: [Home](https://tipt.com.au/)

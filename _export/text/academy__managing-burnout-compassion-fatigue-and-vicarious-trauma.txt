@@ -1,0 +1,12 @@
+TITLE: Academy - TIPT
+DESCRIPTION: Practical tips on how to spot the signs of compassion fatigue, burnout and vicarious trauma and more importantly, how to manage it.
+OG:DESCRIPTION: Practical tips on how to spot the signs of compassion fatigue, burnout and vicarious trauma and more importantly, how to manage it.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Managing-Burnout-Compassion-Fatigue-and-Vicarious-Trauma.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Managing Burnout, Compassion Fatigue and Vicarious Trauma
+img: https://tipt.com.au/wp-content/uploads/2026/05/Managing-Burnout-Compassion-Fatigue-and-Vicarious-Trauma-1080x675.jpg | alt=
+h4: Recent Comments
+h4: Archives
+h4: Categories
+li: No categories

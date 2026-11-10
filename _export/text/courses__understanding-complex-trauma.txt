@@ -1,0 +1,40 @@
+TITLE: Understanding Complex Trauma - TIPT
+DESCRIPTION: This course equips participants with the knowledge of risk factors of complex trauma and how the brain and body responds to trauma.
+OG:DESCRIPTION: This course equips participants with the knowledge of risk factors of complex trauma and how the brain and body responds to trauma.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/young-man-having-headache-holding-his-head-pain-home.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Understanding Complex Trauma
+h3: Course Description
+p: This course equips participants with the knowledge of risk factors of complex trauma and how the brain and body responds to trauma.
+p: Participants will gain the confidence to recognise stress and trauma responses in young people and adults, how behaviour changes as a result and how relationships and belief systems are formed when there is exposure to complex trauma.
+p: This course is designed to teach trauma informed practice, crisis communication and de-escalation strategies which improve communication with clients and employees who may have been exposed to complex trauma.
+h3: This Course Is Suitable For
+p: Those working with children, communities, young adults, trainee employees.
+h3: After This Course You Will Be Able To
+li: Understand the difference between Eustress and Distress
+li: Understand stress responses and the effects on brain and body
+li: Identify different types of traumas.
+li: Understand different attachment styles and how this affects relationships.
+li: Understand how trauma affects brain and emotional development.
+li: Understand how trauma affects memory
+li: Neuroplasticity and changing futures
+li: Identify and practice Crisis Prevention and De-escalation Strategies
+li: Building trust
+li: Providing trauma informed care
+img: https://tipt.com.au/wp-content/uploads/2023/12/young-man-having-headache-holding-his-head-pain-home.jpg | alt=
+p: [Image by Drazen Zigic](https://www.freepik.com/free-photo/young-man-having-headache-holding-his-head-pain-home_26343730.htm#query=stress&position=1&from_view=search&track=sph&uuid=22b2e4fc-ffae-40c6-8bda-664b935b988d) on Freepik
+h4: One day
+p: Course duration
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Funderstanding-complex-trauma%2F&t=Understanding%20Complex%20Trauma)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Funderstanding-complex-trauma%2F&title=Understanding%20Complex%20Trauma)

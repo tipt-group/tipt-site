@@ -1,0 +1,10 @@
+TITLE: Terms and Conditions - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+ARTICLE:PUBLISHED_TIME: 2023-12-18T12:07:00+08:00
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Terms and Conditions
+h4: Recent Comments
+h4: Archives
+h4: Categories
+li: No categories

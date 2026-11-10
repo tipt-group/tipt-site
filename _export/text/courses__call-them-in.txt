@@ -1,0 +1,44 @@
+TITLE: Call Them In - TIPT
+DESCRIPTION: This practical and engaging workshop helps organisations understand, identify and respond to workplace bullying using trauma informed and psychologically safe
+OG:DESCRIPTION: This practical and engaging workshop helps organisations understand, identify and respond to workplace bullying using trauma informed and psychologically safe
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Call-Them-In.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Call Them In
+h3: Course Description
+p: This practical and engaging workshop helps organisations understand, identify and respond to workplace bullying using trauma informed and psychologically safe approaches.
+p: Participants will explore how bullying develops, the impact it has on individuals and teams, and what leaders and staff can do to prevent harm, manage conflict appropriately and create safer workplace cultures
+h3: This Course Is Suitable For
+p: All Leadership and management teams, employees, teams experiencing conflict, communication breakdowns, or cultural challenges, Organisations wanting to strengthen psychological safety and workplace wellbeing
+h3: After This Course You Will Be Able To
+li: Identify bullying behaviours, manipulation tactics, and harmful workplace dynamics
+li: Understand the impact bullying and toxic behaviour have on individuals, teams, and organisational culture
+li: Respond confidently to unfair or unproductive conversations and shift them toward respectful, fair communication
+li: Address communication issues through “Manner Over Matter” approaches that focus on how we speak to each other
+li: Navigate conflict using trauma informed principles and the ACT Matrix framework
+li: Strengthen emotional regulation, curiosity, and respectful communication during difficult interactions
+li: Build psychologically safer workplaces through accountability and connection
+li: Apply the core principles of the FISH! Philosophy®:
+li: Be There
+li: Make Their Day
+li: Play
+li: Choose Your Attitude
+li: Improve workplace relationships, collaboration, and team culture
+li: Develop practical strategies to challenge negative behaviours early and constructively
+li: Create a Team communication charter
+img: https://tipt.com.au/wp-content/uploads/2026/05/Call-Them-In.jpg | alt=
+h4: One day
+p: Course duration
+h4: In-person, Live-online
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fcall-them-in%2F&t=Call%20Them%20In)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fcall-them-in%2F&title=Call%20Them%20In)

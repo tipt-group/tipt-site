@@ -1,0 +1,32 @@
+TITLE: Academy - TIPT
+DESCRIPTION: Academy Archive - TIPT
+OG:DESCRIPTION: Academy Archive - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Self-paced learning courses
+p: You already know the impact of TIPT’s trauma-informed approach—now, we’re making those essential insights available exactly when you need them. Our new self-paced portal takes the core principles of our signature courses and adapts them into a flexible, digital format.
+p: This allows you and your team to dive deep into psychosocial safety and leadership at a pace that fits your schedule, without losing the lived-experience depth that defines our work.
+h4: Looking for something else?
+p: If self-paced courses aren't suitable for you, check out our selection of in-person classroom group training courses
+p: [See More](https://tipt.com.au/courses/)
+img: https://tipt.com.au/wp-content/uploads/2026/05/Managing-Burnout-Compassion-Fatigue-and-Vicarious-Trauma-1024x546.jpg | alt=
+h3: Managing Burnout, Compassion Fatigue and Vicarious Trauma
+p: Practical tips on how to spot the signs of compassion fatigue, burnout and vicarious trauma and more importantly, how to manage it.
+p: [View Course](https://tipt.learnworlds.com/course/managing-burnout-compassion-fatigue-and-vicarious-trauma)
+img: https://tipt.com.au/wp-content/uploads/2026/05/Protective-Behaviours-for-Children-1024x546.jpg | alt=
+h3: Protective Behaviours for Children
+p: Child sexual assault is every parent's worst nightmare. Learn how to teach your child Protective Behaviours to help keep them safe.
+p: [View Course](https://tipt.learnworlds.com/course/protective-behaviours-for-children)
+img: https://tipt.com.au/wp-content/uploads/2026/05/Responding-to-bullying-as-an-employee-1024x546.jpg | alt=
+h3: Responding to bullying as an employee
+p: Learn how to protect yourself if you are experience workplace bullying. Learn practical steps you can take and decide whether to cope, escalate or exit safely.
+p: [View Course](https://tipt.learnworlds.com/course/responding-to-bullying-as-an-employee)
+img: https://tipt.com.au/wp-content/uploads/2026/01/Trauma-Informed-Sexual-Harassment-and-Assault-Response-for-all-Employees-1024x546.jpg | alt=
+h3: Trauma Informed Sexual Harassment and Assault Response for all Employees
+p: This course follows positive duty requirements for sexual harassment. Organizations have a legal requirement to proactively prevent sexual harassment, sex discrimination, and hostile environments. This course helps shift focus from just...
+p: [View Course](https://tipt.learnworlds.com/course/trauma-informed-sexual-harassment-and-assault-response-for-all-employees)
+img: https://tipt.com.au/wp-content/uploads/2026/01/Trauma-Informed-Sexual-Harassment-and-Assault-Response-for-Leaders-1024x546.jpg | alt=
+h3: Trauma Informed Sexual Harassment and Assault Response for Leaders
+p: Learn how to meet positive duty requirements and follow a step by step Trauma Informed Sexual Harassment and Assault Response Plan.
+p: [View Course](https://tipt.learnworlds.com/course/trauma-informed-sexual-harassment-and-assault-response-for-leaders)

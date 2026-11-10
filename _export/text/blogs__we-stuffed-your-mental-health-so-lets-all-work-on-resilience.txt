@@ -1,0 +1,47 @@
+TITLE: We Stuffed Your Mental Health So Lets All Work On Resilience - TIPT
+DESCRIPTION: A narrative journey through chaos to compassion, revealing the power of empathy to foster psychological safety and unleash human potential.
+OG:DESCRIPTION: A narrative journey through chaos to compassion, revealing the power of empathy to foster psychological safety and unleash human potential.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2024/12/back-view-athletic-man-working-out-nature.jpg
+ARTICLE:PUBLISHED_TIME: 2024-12-09T15:38:11+08:00
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+img: https://tipt.com.au/wp-content/uploads/2023/12/tipt_logo_3-e1702988500625.png | alt=
+h2: We Stuffed Your Mental Health So Lets All Work On Resilience
+img: https://tipt.com.au/wp-content/uploads/2024/12/back-view-athletic-man-working-out-nature.jpg | alt=
+img: https://tipt.com.au/wp-content/uploads/2023/12/Tanya-Hallet-Profile-2nd-Square.jpg | alt=
+p: Tanya Hallet
+p: [Image by freepik](https://www.freepik.com/free-photo/back-view-athletic-man-working-out-nature_5999596.htm#fromView=search&page=1&position=23&uuid=66791cac-0c21-4848-8c34-ac8b44f59bd1)
+p: Resilience is the favourite buzz words of the corporate world theses days. Everywhere I look, it is all about “building resilience” or “creating resilient teams” or “leading with resilience”. I love resilience, it’s even one of my favourite keynote speaker topics. But I do not like the way the corporate world is using it.
+p: If feels a bit like “We stuffed your mental health…um…sorry about that. Let’s talk about Resilience.”
+h2: Resilience can’t happen in a workplace without Trauma Informed Care
+p: Firstly, ‘resilience’, can’t happen without adequate support and trauma informed care. Resilience only occurs when people have been supported to overcome difficulties in a way that includes safety, trust, collaboration, choice and empowerment.
+p: For example, if someone has been bullied at work and now suffers from anxiety or depression or another mental health issue as a result, wheeling out ‘resilient’ courses, isn’t going to do jack. That person needed to be supported, validated, provided with alternative work arrangement options, have proper mediation and conflict resolution sessions.
+p: The ‘resilience’ happens when the person is provided with choices and options about how they are engaging with their bully at work. Have they been offered coaching, mentoring or mental health support?
+h2: Resilience and compassion must co-exist
+p: A huge part of resilience is compassion: compassion for others and self-compassion. If you have a workplace where people are routinely rude to each other, don’t help each other out, tear each other down rather than raise them up, then you are going to have a really hard time fostering resilience.
+p: Practicing compassion with each other in the workplace, checking in on them if they are feeling down, offering a helping hand if they are stuck, or standing up for someone when they are being unfairly treated is what makes people feel strong enough within themselves to be resilient.
+p: Self-compassion is also crucial for fostering resilience. If your head is filled with negative self-talk, that you aren’t good enough, or everything is your fault, then you can’t be resilient. All your energy is going into tearing yourself down with your own self talk.
+p: If the environment you are working in is psychologically unsafe, doesn’t allow mistakes, makes your fearful of speaking up, has unrealistic expectations of you, then you are set up for failure, and that feeds negative self-talk.
+p: Building resilience in the workplace is a great idea, but it needs to be done properly. There is no point in throwing resilience programs into workplaces which haven’t done the groundwork or aren’t willing to do the groundwork in fixing toxic culture.
+p: Resilience is a fantastic trait to build in people. But remember, it will only grow if the soil is prepared before you plant the seeds.
+h3: All Blogs
+img: https://tipt.com.au/wp-content/uploads/2024/12/back-view-athletic-man-working-out-nature-150x150.jpg | alt=
+p: We Stuffed Your Mental Health So Lets All Work On Resilience
+img: https://tipt.com.au/wp-content/uploads/2024/11/Managing-Gen-Z-Successfully-In-The-Workplace-150x150.jpg | alt=
+p: Managing Gen Z Successfully In The Workplace
+img: https://tipt.com.au/wp-content/uploads/2024/03/Trauma-Informed-Leadership-–-The-Next-Big-Thing-For-Psychological-Safety-150x150.jpg | alt=
+p: Trauma Informed Leadership – The Next Big Thing For Psychological Safety
+img: https://tipt.com.au/wp-content/uploads/2024/03/First-Responders-And-PTSD-150x150.jpg | alt=
+p: First Responders And PTSD
+img: https://tipt.com.au/wp-content/uploads/2024/02/daughter-sitting-upset-with-her-mother-living-room-150x150.jpg | alt=
+p: What Can Intergenerational Trauma Look Like?
+img: https://tipt.com.au/wp-content/uploads/2024/02/woman-talking-with-employee-business-meeting-sitting-boardroom-table-colleagues-discussion-brainstorming-communication-coworking-space-office-manager-speaking-close-up-handheld-shot-150x150.jpg | alt=
+p: The Narcissistic Bully – A Psychological Hazard
+img: https://tipt.com.au/wp-content/uploads/2024/01/front-view-woman-sitting-couch-150x150.jpg | alt=
+p: Youth At Risk
+img: https://tipt.com.au/wp-content/uploads/2024/01/unstable-bearded-boss-gesturing-head-while-screaming-150x150.jpg | alt=
+p: Workplace Bullying Is A Crime
+img: https://tipt.com.au/wp-content/uploads/2024/01/students-knowing-right-answer-150x150.jpg | alt=
+p: Teachers’ Mental Anguish Through Festive Season
+img: https://tipt.com.au/wp-content/uploads/2023/12/flat-lay-tea-cup-still-life-150x150.jpg | alt=
+p: Consent and Mental Health

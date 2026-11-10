@@ -1,0 +1,49 @@
+TITLE: Blogs - TIPT
+DESCRIPTION: Blogs Archive - TIPT
+OG:DESCRIPTION: Blogs Archive - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Our Blog
+p: These blogs offer a thorough exploration of the personal and professional experiences that shape today’s society and workplaces. Through candid reflections and expert analysis, these writings provide a deep dive into the intricate challenges of the contemporary socio-professional landscape—from the complexities of diversity and inclusion to the evolving nature of leadership.
+p: By bridging the gap between lived experience and professional practice, these insights serve as a platform for dissecting prevalent industry issues and fostering positive change. Each piece is designed to empower readers with practical wisdom and evidence-based perspectives, building a community of engaged individuals committed to creating safer, more empathetic personal and professional spheres.
+img: https://tipt.com.au/wp-content/uploads/2024/12/back-view-athletic-man-working-out-nature-1024x683.jpg | alt=
+h3: We Stuffed Your Mental Health So Lets All Work On Resilience
+p: Resilience is the favourite buzz words of the corporate world theses days. Everywhere I look, it is all about “building resilience” or “creating resilient teams” or “leading with resilience”. I love resilience, it’s even one of my favourite keynote speaker topics. But I do not like the way the corporate world is using it. If […]
+p: [Read Article](https://tipt.com.au/blogs/we-stuffed-your-mental-health-so-lets-all-work-on-resilience/)
+img: https://tipt.com.au/wp-content/uploads/2024/11/Managing-Gen-Z-Successfully-In-The-Workplace-1024x683.jpg | alt=
+h3: Managing Gen Z Successfully In The Workplace
+p: I’ll be honest, I love working with Gen Z. However, I can see why so many others find them a bit of a minefield. I speak to leaders who find them a bit of mystery, or find them high maintenance, or can’t really figure out what to do with them. Why am I even qualified […]
+p: [Read Article](https://tipt.com.au/blogs/managing-gen-z-successfully-in-the-workplace/)
+img: https://tipt.com.au/wp-content/uploads/2024/03/Trauma-Informed-Leadership-–-The-Next-Big-Thing-For-Psychological-Safety-1024x683.jpg | alt=
+h3: Trauma Informed Leadership – The Next Big Thing For Psychological Safety
+p: Warning: The following blog includes adult themes and language and is not suitable for all readers.
+p: [Read Article](https://tipt.com.au/blogs/trauma-informed-leadership-the-next-big-thing-for-psychological-safety/)
+img: https://tipt.com.au/wp-content/uploads/2024/03/First-Responders-And-PTSD-1024x683.jpg | alt=
+h3: First Responders And PTSD
+p: I was stuck one night with someone I was doing support work for. The young person was mentally very unwell, and I was alone with her for four hours. My head was held over live electrical wires, I had attempted repeatedly to stop the young person trying to start a fire or hurt herself and […]
+p: [Read Article](https://tipt.com.au/blogs/first-responders-and-ptsd/)
+img: https://tipt.com.au/wp-content/uploads/2024/02/daughter-sitting-upset-with-her-mother-living-room-1024x683.jpg | alt=
+h3: What Can Intergenerational Trauma Look Like?
+p: I was trying to explain to a group of friends the other day that how we are raised as children has a huge impact on how we parent our own children and the way we live. I was explaining how difficult it can be to recognise and then break intergenerational trauma cycles. “I don’t believe […]
+p: [Read Article](https://tipt.com.au/blogs/what-can-intergenerational-trauma-look-like/)
+img: https://tipt.com.au/wp-content/uploads/2024/02/woman-talking-with-employee-business-meeting-sitting-boardroom-table-colleagues-discussion-brainstorming-communication-coworking-space-office-manager-speaking-close-up-handheld-shot-1024x683.jpg | alt=
+h3: The Narcissistic Bully – A Psychological Hazard
+p: If you have managed to escape being on the end of a narcissist, then you are one of the lucky ones. Many of us have experienced either working with or being in the relationship with a narcissist. And they are one of the greatest psychological hazards to the workplace. When you first encounter one in […]
+p: [Read Article](https://tipt.com.au/blogs/the-narcissistic-bully-a-psychological-hazard/)
+img: https://tipt.com.au/wp-content/uploads/2024/01/front-view-woman-sitting-couch-1024x691.jpg | alt=
+h3: Youth At Risk
+p: Warning: The following blog mentions sexual assault, suicide, drug and alcohol misuse and domestic violence. It may be upsetting for some readers.
+p: [Read Article](https://tipt.com.au/blogs/youth-at-risk/)
+img: https://tipt.com.au/wp-content/uploads/2024/01/unstable-bearded-boss-gesturing-head-while-screaming-1024x683.jpg | alt=
+h3: Workplace Bullying Is A Crime
+p: You know, every time I see the word ‘bully’ in print, it triggers a punch -in- the -gut reaction for me. I was bullied horribly at school. And while many people think this is just a ‘school’ issue, recent reports of people suiciding because of bullying at work are increasing. And people are alarmed. How […]
+p: [Read Article](https://tipt.com.au/blogs/workplace-bullying-is-a-crime/)
+img: https://tipt.com.au/wp-content/uploads/2024/01/students-knowing-right-answer-1024x683.jpg | alt=
+h3: Teachers’ Mental Anguish Through Festive Season
+p: I was at an end of year Christmas celebration when I realised that the man, I was talking to was struggling so badly with compassion fatigue and stress that he couldn’t sleep, was highly anxious and deeply depressed. While the fairy lights twinkled around us, people danced and the music thumped, I looked into his […]
+p: [Read Article](https://tipt.com.au/blogs/teachers-mental-anguish-through-festive-season/)
+img: https://tipt.com.au/wp-content/uploads/2023/12/flat-lay-tea-cup-still-life-1024x683.jpg | alt=
+h3: Consent and Mental Health
+p: Nearly 50% of people who experience sexual assault go on to develop PTSD, coupled with anxiety and depression. A third of the people who experience sexual harassment go on to develop anxiety and depression. As someone who has experience all three conditions, I can tell you, they are horribly unpleasant and at times, living with […]
+p: [Read Article](https://tipt.com.au/blogs/consent-and-mental-health/)

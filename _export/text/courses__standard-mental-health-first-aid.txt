@@ -1,0 +1,37 @@
+TITLE: Standard Mental Health First Aid - TIPT
+DESCRIPTION: This course equips adults with the knowledge, skills, and confidence to recognise, understand and respond to a friend, family member, co-worker, or another
+OG:DESCRIPTION: This course equips adults with the knowledge, skills, and confidence to recognise, understand and respond to a friend, family member, co-worker, or another
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/Standard-MHFA.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Standard Mental Health First Aid
+h3: Course Description
+p: This course equips adults with the knowledge, skills, and confidence to recognise, understand and respond to a friend, family member, co-worker, or another adult, experiencing a mental health problem or mental health crisis.
+p: Adults will learn the signs and symptoms of common mental health problems, how to recognise and respond to an emerging or worsening mental health problem and the treatments and supports available.
+p: Participants will gain the confidence to approach, converse with and support someone they are concerned about following a practical, evidence-based action plan.
+h3: This Course Is Suitable For
+p: Suitable for individuals, workplaces of all sizes and volunteer and community-based groups. Any adult (aged 18+) can attend.
+h3: After This Course You Will Be Able To
+p: Upon completion of this course participants will be able to:
+li: Recognise the signs and symptoms of mental health problems in adults
+li: Use an evidence-based action plan to initiate a mental health first aid conversation
+li: Know the barriers to help-seeking and how to overcome these
+li: Assess for a range of crisis situations and provide initial support
+li: Understand the prevalence and impact of mental illnesses, risk factors and treatments and supports available
+li: Apply self-care practices as a Mental Health First Aider
+p: Includes MHFA manual
+img: https://tipt.com.au/wp-content/uploads/2023/12/Standard-MHFA.jpg | alt=
+h4: Two days
+p: Course duration
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fstandard-mental-health-first-aid%2F&t=Standard%20Mental%20Health%20First%20Aid)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fstandard-mental-health-first-aid%2F&title=Standard%20Mental%20Health%20First%20Aid)

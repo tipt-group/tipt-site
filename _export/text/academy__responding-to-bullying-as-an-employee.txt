@@ -1,0 +1,12 @@
+TITLE: Academy - TIPT
+DESCRIPTION: Learn how to protect yourself if you are experience workplace bullying. Learn practical steps you can take and decide whether to cope, escalate or exit safely.
+OG:DESCRIPTION: Learn how to protect yourself if you are experience workplace bullying. Learn practical steps you can take and decide whether to cope, escalate or exit safely.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Responding-to-bullying-as-an-employee.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Responding to bullying as an employee
+img: https://tipt.com.au/wp-content/uploads/2026/05/Responding-to-bullying-as-an-employee-1080x675.jpg | alt=
+h4: Recent Comments
+h4: Archives
+h4: Categories
+li: No categories

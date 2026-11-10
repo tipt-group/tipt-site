@@ -1,0 +1,37 @@
+TITLE: Recognising And Responding To PTSD - TIPT
+DESCRIPTION: Post-traumatic stress disorder (PTSD) is a mental health condition that's triggered by a terrifying event — either experiencing it or witnessing it. Symptoms
+OG:DESCRIPTION: Post-traumatic stress disorder (PTSD) is a mental health condition that's triggered by a terrifying event — either experiencing it or witnessing it. Symptoms
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/sad-man-holding-head-with-hand-scaled.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Recognising And Responding To PTSD
+h3: Course Description
+p: Post-traumatic stress disorder (PTSD) is a mental health condition that’s triggered by a terrifying event — either experiencing it or witnessing it. Symptoms may include flashbacks, nightmares and severe anxiety, as well as uncontrollable thoughts about the event.
+p: If PTSD is untreated, it can lead to severe and long term mental health conditions including depression, anxiety, substance misuse, even suicide.
+p: This training course provides critical insight into PTSD signs and symptoms, how to apply mental health first aid and encourage professional and workplace supports.
+h3: This Course Is Suitable For
+p: Suitable for all employees
+h3: After This Course You Will Be Able To
+li: Define trauma
+li: Understand PTSD (Post Traumatic Stress Disorder)
+li: Recognise signs and symptoms
+li: Understand the importance of triggers
+li: Provide crisis support and communication
+li: Apply mental health first aid
+li: Provide workplace supports
+img: https://tipt.com.au/wp-content/uploads/2023/12/sad-man-holding-head-with-hand-scaled.jpg | alt=
+p: [Image by jcomp](https://www.freepik.com/free-photo/sad-man-holding-head-with-hand_3805602.htm#query=ptsd&position=18&from_view=search&track=sph&uuid=a8b975f4-02e3-4377-b83a-78f6a9e18862) on Freepik
+h4: Half day
+p: Course duration
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Frecognising-and-responding-to-ptsd%2F&t=Recognising%20And%20Responding%20To%20PTSD)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Frecognising-and-responding-to-ptsd%2F&title=Recognising%20And%20Responding%20To%20PTSD)

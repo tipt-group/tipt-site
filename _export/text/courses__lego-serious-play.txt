@@ -1,0 +1,39 @@
+TITLE: LEGO Serious Play - TIPT
+DESCRIPTION: LEGO® SERIOUS PLAY® is a facilitated thinking, communication and problem-solving technique for use with organisations, teams and individuals.
+OG:DESCRIPTION: LEGO® SERIOUS PLAY® is a facilitated thinking, communication and problem-solving technique for use with organisations, teams and individuals.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2024/09/lego-1124009_19201280.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: LEGO® SERIOUS PLAY®
+h3: Course Description
+p: LEGO® SERIOUS PLAY® is a facilitated thinking, communication and problem-solving technique for use with organisations, teams and individuals.
+p: It is used worldwide for global companies and organisations such as like IKEA, Samsung, Virgin Atlantic, and Hitachi Electronics Services, for problem-solving and developing strategy and business planning.
+p: LEGO® SERIOUS PLAY® is a fun and engaging way to improve organisational productivity by:
+li: Building trust and relationships in teams and organisations
+li: Encouraging positive mental health for individuals and groups
+li: Building psychological safety
+li: Building empathy and emotional intelligence for better work culture
+li: Identifying problems and come up with strategies to solve them
+p: Customised workshops designed specifically for your organisation needs.
+p: Get in touch for a no obligation discovery call today.
+h3: This Course Is Suitable For
+p: All teams and groups.
+h3: After This Course You Will Be Able To
+li: The course outcomes will be specifically designed for your team’s needs.
+img: https://tipt.com.au/wp-content/uploads/2024/09/lego-1124009_19201280.jpg | alt=
+p: Image by [Clovis Cheminot](https://pixabay.com/users/clovis_cheminot-949172/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1124009) from [Pixabay](https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1124009)
+h4: Customised per need
+p: Course duration
+h4: In-person, Live-online
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Flego-serious-play%2F&t=LEGO%20Serious%20Play)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Flego-serious-play%2F&title=LEGO%20Serious%20Play)

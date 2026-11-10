@@ -1,0 +1,14 @@
+TITLE: Contact - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+ARTICLE:PUBLISHED_TIME: 2023-12-18T12:06:49+08:00
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Get in Touch
+h2: Your Details
+p: Let us know how to get back to you.
+h2: Contact Us
+p: We are open 9am-5pm Mon-Fri
+p: and other times by appointment
+p: Call Tanya direct on [0424 988052](tel:0424988052)
+p: Email us at [tanya@tipt.com.au](mailto:tanya@tipt.com.au)
+p: Follow us on [LinkedIn](https://www.linkedin.com/in/tanya-hallett/)

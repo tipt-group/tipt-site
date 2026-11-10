@@ -1,0 +1,59 @@
+TITLE: About - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+ARTICLE:PUBLISHED_TIME: 2023-12-18T11:57:04+08:00
+IFRAME: https://www.youtube.com/embed/NHPqAslmetY?feature=oembed
+IFRAME: https://www.youtube.com/embed/h7y0O6HCoqQ?feature=oembed
+IFRAME: https://www.youtube.com/embed/fE7IP3QqUko?feature=oembed
+IFRAME: https://www.youtube.com/embed/keXgiraSzC8?feature=oembed
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: About
+p: Build safer, stronger, and more resilient workplaces with our Trauma-Informed Practice and Psychological Safety programs—trusted by leaders across government, defence, and high-risk industries.
+p: We deliver high-impact keynote presentations, executive consulting, and tailored training programs with LEGO® Serious Play® designed to meet your organisation’s unique risk profile, workforce, and positive duty obligations. Our work goes beyond compliance, equipping leaders and teams with practical capability to embed psychological safety into everyday decision-making, leadership, and culture.
+p: Delivered by a certified LEGO® Serious Play facilitator® and trauma specialist, with experience working alongside Defence and complex operating environments, our programs address trauma not as an abstract concept, but as a real psychosocial risk that affects performance, safety, wellbeing, and organisational trust.
+p: Participants gain a clear, applied understanding of:
+li: How trauma and chronic stress impact the brain, body, behaviour, and belief systems
+li: Why traditional responses often fail under pressure
+li: How to respond with confidence, empathy, and clarity in high-stakes or triggering situations
+li: What psychologically safe leadership looks like in practice—not just policy
+p: Our approach enables leaders to respond effectively to distress, reduce harm, and foster environments where people feel safe to speak up, perform, and recover.
+p: Available face-to-face, live online, or self paced online, our programs support organisations to move from awareness to action—creating workplaces that are not only compliant, but psychosocially safe, inclusive, and resilient by design.
+p: Build psychologically safe, resilient workplaces—where people and performance thrive.
+img: https://tipt.com.au/wp-content/uploads/2026/06/Tanya.jpg | alt=
+h2: In The Media
+p: See TIPT in action. As a recognized voice in trauma-informed practice and workplace mental health, we are proud to share our insights through Australia’s leading media outlets and industry platforms. Browse our recent features and interviews below.
+p: WA Defence Review
+h3: EXPO VIGNETTE: Trauma Informed Practice Training (TIPT) @ Indo Pacific 2025
+p: 4-Dec-2025 | 2 min 37 sec
+p: Gen Z are a whole new era in our workforce. By 2025, 30% of our workforce will be Gen Z. And the "old ways" of leading just don't work anymore. This presentation looks at the impact technology has had on Gen Z, the flattening of the workplace hierarchy, the need for leadership authenticity and trauma informed leadership.
+p: DDD Perth
+h3: Leading GenZ
+p: 16-Oct-2025 | 21 min 02 sec
+p: Gen Z are a whole new era in our workforce. By 2025, 30% of our workforce will be Gen Z. And the "old ways" of leading just don't work anymore. This presentation looks at the impact technology has had on Gen Z, the flattening of the workplace hierarchy, the need for leadership authenticity and trauma informed leadership.
+p: Famous Interviews | with Joe Dimino
+h3: Trauma Informed Practice Specialist, Mental Health Advocate, Speaker, Coach & Teacher Tanya Hallett
+p: 18-Oct-2024 | 21 min 25 sec
+p: Welcome to a new edition of the Famous Interviews with Joe Dimino series .. On this episode, we talk with Trauma Informed Practice Specialist, Mental Health Advocate, Speaker, Coach & Teacher Tanya Hallett .. She is a specialist in Trauma Informed Practice and it's implementation and its journey into the corporate world. She is...
+p: KAJ Masterclass LIVE | with Khudania Ajay
+h3: How to Create Psychological Safety in Our Workplaces with Tanya Hallett
+p: 18-Oct-2024 | 31 min 18 sec
+p: Learn how to foster psychological safety in the workplace with Trauma-Informed Leadership expert, Tanya Hallett. She shares insights on minimizing psychosocial risks, supporting mental health, and building safe, supportive environments using trauma-informed approaches...
+img: https://tipt.com.au/wp-content/uploads/2024/11/ab6765630000ba8aa32eec8c1e9b9643baf6793f.jpg | alt=
+p: Leading beyond Limits: Cultivating Creativity | with Shawn Carney
+p: 27-Nov-2024 | 44 min 39 sec
+h3: Leading beyond Limits: Cultivating Creativity with guest Tany Hallett
+p: On this episode of Leading Beyond Limits: Cultivating Creativity, my guest is Tanya Hallett. Please be aware that this episode includes descriptions of trauma and mentions of stillbirth. After spending more than 20 years...
+p: [Open in Spotify](https://open.spotify.com/episode/4Mp5vSkuJxHsRzwiSoNUH0)
+img: https://tipt.com.au/wp-content/uploads/2024/11/ab6765630000ba8afafd589b32e4514f6769fbba.jpg | alt=
+p: Triumph Beyond Trauma | with Rosie Skene
+p: 26-Nov-2024 | 1 hr 36 min
+h3: Episode 4 - Tanya Hallet
+p: ** Content Warning **
+p: Due to the nature of this Podcast and the discussions that I have with Guests, I feel it's important to underline that there may be content within the episodes that have the potential to cause harm. Listener discretion is advised. If y...
+p: [Open in Spotify](https://open.spotify.com/episode/4Mp5vSkuJxHsRzwiSoNUH0)
+img: https://tipt.com.au/wp-content/uploads/2024/11/ab6765630000ba8a83741336a2e426fac52c3740.jpg | alt=
+p: UnhousedUSA: Conversations for the Future | with Dr. Beth Fisher
+p: 23-Nov-2024 | 39 min 38 sec
+h3: Tanya Hallett - Trauma Informed Practices
+p: In this episode of Unhoused USA, Dr. Beth Fisher and Tanya Hallett discuss the importance of trauma-informed practices in supporting individuals experiencing housing challenges, particularly focusing on the unique needs of Gen Z. They...
+p: [Open in Spotify](https://open.spotify.com/episode/4Mp5vSkuJxHsRzwiSoNUH0)

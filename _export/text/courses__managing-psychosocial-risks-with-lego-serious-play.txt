@@ -1,0 +1,44 @@
+TITLE: Managing Psychosocial Risks with LEGO SERIOUS PLAY - TIPT
+DESCRIPTION: Psychosocial hazards are now one of the biggest risks facing modern workplaces.
+OG:DESCRIPTION: Psychosocial hazards are now one of the biggest risks facing modern workplaces.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Managing-Psychosocial-Risks-with-LEGO-SERIOUS-PLAY.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Managing Psychosocial Risks with LEGO® SERIOUS PLAY®
+h3: Course Description
+p: Psychosocial hazards are now one of the biggest risks facing modern workplaces.
+p: High workloads, workplace conflict, bullying, poor communication, psychological harm, burnout, exposure to trauma, and lack of support can significantly impact employee wellbeing, workplace culture, productivity, retention, and organisational risk.
+p: Under WHS legislation, organisations have a legal responsibility to identify and manage psychosocial hazards — but many leaders and teams still feel unsure about where to start or how to have these conversations effectively.
+p: This engaging and practical one-day workshop helps organisations better understand psychosocial risks and provides actionable strategies to create safer, healthier, and more connected workplaces.
+p: Using LEGO® SERIOUS PLAY®, participants explore workplace challenges, communication dynamics, stressors, and solutions through interactive and hands-on activities that encourage deeper thinking, collaboration, and meaningful discussion.
+p: This is not just another compliance workshop — it is a transformative learning experience designed to create real cultural change.
+h3: This Course Is Suitable For
+p: Leaders and managers, employees, HR practitioners and people & culture teams, Organisations wanting to strengthen psychosocial safety and workplace wellbeing.
+h3: After This Course You Will Be Able To
+li: Define and identify psychosocial hazards in the workplace
+li: Understand the difference between psychosocial safety and psychological safety
+li: Explore legal responsibilities under Work Health and Safety (WHS) legislation
+li: Recognise how workplace culture, leadership, communication, and systems contribute to psychosocial risk
+li: Build psychologically safer workplaces through practical leadership and communication strategies
+li: Identify psychosocial hazards impacting individuals and teams
+li: Develop and apply a Psychosocial Risk Matrix
+li: Implement practical strategies to manage psychosocial risks within teams and organisations
+li: Strengthen workplace wellbeing, connection, and resilience
+li: Have supportive, open, and psychologically safe mental health conversations
+li: Increase confidence in responding to workplace stress, burnout, and employee wellbeing concerns
+img: https://tipt.com.au/wp-content/uploads/2026/05/Managing-Psychosocial-Risks-with-LEGO-SERIOUS-PLAY.jpg | alt=
+h4: One day
+p: Course duration
+h4: In-person, Live-online
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fmanaging-psychosocial-risks-with-lego-serious-play%2F&t=Managing%20Psychosocial%20Risks%20with%20LEGO%20SERIOUS%20PLAY)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fmanaging-psychosocial-risks-with-lego-serious-play%2F&title=Managing%20Psychosocial%20Risks%20with%20LEGO%20SERIOUS%20PLAY)

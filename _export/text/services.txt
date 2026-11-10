@@ -1,0 +1,46 @@
+TITLE: Services - TIPT
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/pexels-fauxels-3184398-scaled.jpg
+ARTICLE:PUBLISHED_TIME: 2023-12-18T11:57:15+08:00
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: How To Work With Us...
+h2: For Human Resources Teams
+p: Customised training can be provided to your HR team to tackle specific issues related to Trauma Informed Practice, Mental Health First Aid and Identifying and Mitigating Psychosocial Hazards.
+p: Training can be tailored to the context of your industry when providing support to individual employees and teams.
+h2: For Managers And Leaders
+p: Managers and Leaders may prefer to have sessions delivered separately from their team, specifically tailored for their work context.
+p: With the changing laws regarding positive duty and psychosocial hazards, managers, and leaders now more than ever need to have a solid understanding of trauma informed practice and mental health when ensuring the safety of themselves and their employees.
+h3: Customised Training Programs
+p: TIPT can create and run customised training programs to address specific challenges which your organisation may be facing.
+p: Whether you need a variation on programs offered or entirely bespoke programs created, we can help.
+h3: Group Training
+p: If your team or organisation requires several people to complete the same training, get it all done at once!
+p: We can come to your premises and conduct the training face to face or set it up online if required.
+h3: Larger Audiences
+p: Time is a scarce resource for many and if you need to reach many attendees quickly, a presentation may be the way to do it.
+p: An overview of some of our courses can be given in a presentation format allowing the audience to gain some overall understanding of a particular issue to fit a specific timeframe or requirement.
+h3: Listening and Planning Sessions – Return to Work
+p: If you have an employee who has suffered from a psychological injury due to incident or trauma, returning or continuing in the workplace can seem distressing and overwhelming.
+p: Founder Tanya Hallett can provide an impartial safe space for the employee to be listened to and validated before creating an individual return to work plan or support plan which addresses psychological safety for the employee. This is essential for a smooth transition through the incident and back into the workplace where possible.
+img: https://tipt.com.au/wp-content/uploads/2025/08/Tanya-Services_.jpg | alt=
+h3: LIVED EXPERIENCE
+p: Many people find that they can relate more to a person delivering a presentation from lived experience. [TIPT founder Tanya Hallett](https://tipt.com.au/about/) has extensive lived experience in trauma including PTSD, anxiety and depression, grief and domestic violence. Please get in touch if you have a team that would benefit from hearing personalised stories of resilience and recovery.
+h1: How We Work...
+h2: Training Delivery Options
+li: Client Premises: Where you have a team or group of employees, training can be delivered privately on your own premises. Face to face sessions can be run for clients in Perth and throughout WA.
+li: Zoom Training: If you have staff spread across different locations, or who are working from home, we offer remote training via Zoom.
+li: Public Training: For individuals who wish to undertake training on their own, check our course calendar for scheduled public training courses.
+h2: Prerequisites
+li: For training on client premises, the training room will need to be equipped with a whiteboard and projector.
+li: A 20% deposit will be required when booking training for a group with the remainder of the balance paid 24 hours before the training takes place.
+li: Course fees cannot be refunded, but training can be rescheduled within a 12 month period.
+li: If cancellation is given less that 24 hours in advance, then no rescheduling will be possible.
+li: Clients who require customised training will need to meet with me prior to the training to discuss specific requirements.
+h2: Training Courses
+p: Our courses offer a dedicated space for teams to step away from the daily grind and engage in deep, facilitated discussions on psychosocial safety and trauma-informed practice. By bringing our experts directly into your environment, we create a high-impact learning experience...
+p: [Continue](https://tipt.com.au/courses/)
+h2: Self-Paced Learning
+p: Our new self-paced portal takes the core principles of our signature courses and adapts them into a flexible, digital format. This allows you and your team to dive deep into psychosocial safety and leadership at a pace...
+p: [Continue](https://tipt.com.au/academy/)
+h2: Ready To Discuss Your Needs?
+p: [Contact us Here](https://tipt.com.au/contact/)

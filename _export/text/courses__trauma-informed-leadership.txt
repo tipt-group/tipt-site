@@ -1,0 +1,48 @@
+TITLE: Trauma Informed Leadership - TIPT
+DESCRIPTION: This practical and engaging course equips leaders with the skills, confidence, and strategies needed to foster psychological safety, mitigate psychosocial
+OG:DESCRIPTION: This practical and engaging course equips leaders with the skills, confidence, and strategies needed to foster psychological safety, mitigate psychosocial
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Trauma-Informed-Leadership.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Trauma Informed Leadership
+h3: Course Description
+p: This practical and engaging course equips leaders with the skills, confidence, and strategies needed to foster psychological safety, mitigate psychosocial risks, and lead teams with empathy, consistency, and accountability.
+p: Participants will learn how to create safer, more connected workplaces while maintaining clear boundaries and effectively responding to stress, burnout, mental health challenges, and vicarious trauma within teams and organisations.
+p: Designed for leaders, managers, supervisors, and professionals working in high-pressure or people-focused environments, this training combines trauma informed practice principles with practical leadership tools that can be immediately implemented in the workplace.
+h3: This Course Is Suitable For
+p: Team leaders, Supervisors, Managers, Leadership roles
+h3: After This Course You Will Be Able To
+li: Create and maintain psychological safety within teams
+li: Identify and mitigate psychosocial hazards and risks
+li: Demonstrate emotional regulation and respectful communication practices
+li: Lead with empathy while maintaining consistent boundaries and accountability
+li: Empower staff through positive reinforcement and psychologically safe leadership approaches
+li: Recognise stress indicators in themselves and others
+li: Understand the impact of stress and trauma on behaviour, communication, and workplace performance
+li: Apply crisis prevention and co-regulation strategies in challenging situations
+li: Navigate difficult conversations using a Trauma Informed Response Flow
+li: Apply the five principles of trauma informed practice:
+li: Safety
+li: Trust
+li: Collaboration
+li: Choice
+li: Empowerment
+li: Respond to employee distress through curiosity rather than judgement
+li: Strengthen team connection, resilience, and workplace wellbeing
+p: By the end of the course, participants will leave with practical tools and increased confidence to support psychologically safer workplaces, healthier team dynamics, and more effective leadership practices.
+img: https://tipt.com.au/wp-content/uploads/2026/05/Trauma-Informed-Leadership.jpg | alt=
+h4: Two days
+p: Course duration
+h4: In-person, Live-online
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Ftrauma-informed-leadership%2F&t=Trauma%20Informed%20Leadership)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Ftrauma-informed-leadership%2F&title=Trauma%20Informed%20Leadership)

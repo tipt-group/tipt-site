@@ -1,0 +1,12 @@
+TITLE: Academy - TIPT
+DESCRIPTION: Child sexual assault is every parent's worst nightmare. Learn how to teach your child Protective Behaviours to help keep them safe.
+OG:DESCRIPTION: Child sexual assault is every parent's worst nightmare. Learn how to teach your child Protective Behaviours to help keep them safe.
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Protective-Behaviours-for-Children.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+h1: Protective Behaviours for Children
+img: https://tipt.com.au/wp-content/uploads/2026/05/Protective-Behaviours-for-Children-1080x675.jpg | alt=
+h4: Recent Comments
+h4: Archives
+h4: Categories
+li: No categories

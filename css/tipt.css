@@ -1,0 +1,205 @@
+/* ==========================================================================
+   TIPT additions. Loaded after style-v7.css (shared with tanyahallett.com,
+   keep that file untouched so the two sites stay in sync).
+   ========================================================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.anchor-offset { scroll-margin-top: 4.5rem; }
+.narrow { max-width: 46rem; margin-inline: auto; }
+.section-more { margin-top: 2rem; font-weight: 600; }
+
+/* Two-column text + media */
+.split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+.split-grid .section-head { margin-bottom: 0; }
+@media (max-width: 860px) {
+  .split-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+.rounded-photo {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.accred-badge {
+  width: min(280px, 70vw);
+  height: auto;
+  margin-inline: auto;
+  background: #fff;
+  padding: 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+/* Cards with a cover image (courses, self-paced, blog) */
+.media-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 1.6rem;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--speed) ease, box-shadow var(--speed) ease;
+}
+.media-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.media-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-bottom: 1.25rem;
+}
+.media-card > :not(img) { margin-inline: 1.5rem; }
+.media-card .tag { align-self: flex-start; }
+.media-card .card-link { margin-top: auto; padding-top: 0.5rem; color: var(--purple); }
+.media-card:hover h3 { color: var(--purple); }
+
+/* About: media + podcasts */
+.video-meta { display: block; font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.35em; }
+.video-thumb.square { aspect-ratio: 16 / 9; }
+.podcast-card .video-thumb img { object-fit: contain; background: var(--ink); }
+.podcast-card:hover { transform: none; box-shadow: none; }
+
+.principle-list.narrow { max-width: 50rem; }
+
+/* Training page */
+.lived-experience {
+  margin-top: 2.5rem;
+  padding: 1.75rem;
+  border-left: 4px solid var(--orange);
+  background: var(--paper);
+}
+.lived-experience p:last-child { margin-bottom: 0; }
+.delivery-list { font-size: 1rem; }
+.delivery-list li { flex-direction: column; gap: 0.15rem; }
+.delivery-list span:first-child { color: var(--ink); font-weight: 600; }
+.delivery-list span:last-child { color: var(--ink-soft); }
+
+/* Course detail */
+.breadcrumbs { font-size: 0.88rem; margin-bottom: 1rem; color: var(--ink-soft); }
+.breadcrumbs a { font-weight: 600; }
+.course-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+.course-aside { display: grid; gap: 1.5rem; position: sticky; top: 5.5rem; }
+.course-aside .format-meta { margin: 0 0 1.5rem; }
+.course-aside .aside-link { margin: 1rem 0 0; font-size: 0.92rem; font-weight: 600; }
+@media (max-width: 860px) {
+  .course-grid { grid-template-columns: 1fr; }
+  .course-aside { position: static; order: -1; }
+}
+
+/* Long-form text (blog posts, course descriptions) */
+.prose { font-size: 1.06rem; }
+.prose p, .prose li { max-width: 68ch; }
+.prose h2 { margin-top: 1.8em; font-size: clamp(1.4rem, 2.4vw, 1.75rem); }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { margin-top: 1.5em; }
+.prose ul ul { margin-top: 0.4em; }
+.prose blockquote {
+  margin: 1.5em 0;
+  padding: 0.25em 0 0.25em 1.25em;
+  border-left: 3px solid var(--purple);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+.prose blockquote p { color: var(--ink); }
+.prose sup { font-size: 0.6em; }
+
+/* Blog post */
+.post-hero { padding-block: 3.5rem 2rem; }
+.post-meta { font-size: 0.92rem; color: var(--ink-soft); margin: 0; }
+.post-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 2.5rem;
+}
+.post-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 3.5rem 0 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.post-nav a { font-family: var(--font-display); font-weight: 600; text-decoration: none; color: var(--ink); }
+.post-nav a:hover { color: var(--purple); }
+.post-nav span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--orange);
+  margin-bottom: 0.3em;
+}
+.post-nav-next { grid-column: 2; text-align: right; }
+@media (max-width: 640px) {
+  .post-nav { grid-template-columns: 1fr; }
+  .post-nav-next { grid-column: 1; text-align: left; }
+}
+
+/* Contact */
+.contact-form .field input { width: 100%; }
+.optional { font-weight: 400; color: var(--ink-soft); }
+
+/* Newsletter band (Mailchimp) */
+.newsletter-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+.newsletter-grid h2 { margin-bottom: 0.4em; }
+.newsletter-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: end;
+}
+.newsletter-form .mc-responses { grid-column: 1 / -1; }
+.newsletter-form button { width: 100%; }
+@media (max-width: 860px) {
+  .newsletter-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 520px) {
+  .newsletter-form { grid-template-columns: 1fr; }
+}
+
+/* Footer acknowledgement */
+.footer-acknowledgement {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 2.5rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border-on-dark);
+}
+.footer-acknowledgement + .footer-bottom { margin-top: 0; }
+.footer-contact p { color: rgba(250, 247, 255, 0.75); font-size: 0.92rem; }
+.footer-acknowledgement img { width: 150px; height: auto; flex-shrink: 0; }
+.footer-acknowledgement p { font-size: 0.85rem; margin: 0; max-width: none; color: rgba(250, 247, 255, 0.7); }
+@media (max-width: 640px) {
+  .footer-acknowledgement { flex-direction: column; align-items: flex-start; }
+}

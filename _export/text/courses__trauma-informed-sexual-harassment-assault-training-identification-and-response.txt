@@ -1,0 +1,35 @@
+TITLE: Trauma Informed Sexual Harassment/ Assault Training Identification And Response - TIPT
+DESCRIPTION: This course equips employees with the skills, confidence and knowledge to recognise different types of sexual harassment, identify which groups are most at
+OG:DESCRIPTION: This course equips employees with the skills, confidence and knowledge to recognise different types of sexual harassment, identify which groups are most at
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2023/12/defocused-person-protesting-with-writing-hand-world-environment-day-outdoors.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Trauma Informed Sexual Harassment/ Assault Training Identification And Response
+h3: Course Description
+p: This course equips employees with the skills, confidence and knowledge to recognise different types of sexual harassment, identify which groups are most at risk, proactively demonstrate respectful behaviours and encourage bystander reporting.
+p: Course participants will learn how sexual harassment can trigger stress and trauma responses, how to respond to sexual harassment reports in a trauma informed way, how to apply mental health first aid and what supports are available.
+p: Participants will also learn how to provide trauma informed care and mental health support until professional support can be enlisted.
+h3: This Course Is Suitable For
+p: All employees.
+h3: After This Course You Will Be Able To
+li: Define Sexual Harassment/Assault, Identify who is most at risk,
+li: Encouraging respectful behaviours and bystander reporting
+li: Understand Stress and Trauma Response to sexual harassment and sexual assault.
+li: Provide Trauma Informed Response including active listening, validation, safety
+li: Provide Trauma Informed Care to colleagues including reporting options and mental health first aid.
+img: https://tipt.com.au/wp-content/uploads/2023/12/defocused-person-protesting-with-writing-hand-world-environment-day-outdoors.jpg | alt=
+p: Image by [Freepik](https://www.freepik.com/free-photo/defocused-person-protesting-with-writing-hand-world-environment-day-outdoors_30124946.htm#query=sexual%20harassment&position=17&from_view=search&track=ais&uuid=112d1b2c-5514-44fe-8bf7-634360341fe7)
+h4: Half day
+p: Course duration
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Ftrauma-informed-sexual-harassment-assault-training-identification-and-response%2F&t=Trauma%20Informed%20Sexual%20Harassment%2F%20Assault%20Training%20Identification%20And%20Response)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Ftrauma-informed-sexual-harassment-assault-training-identification-and-response%2F&title=Trauma%20Informed%20Sexual%20Harassment%2F%20Assault%20Training%20Identification%20And%20Response)

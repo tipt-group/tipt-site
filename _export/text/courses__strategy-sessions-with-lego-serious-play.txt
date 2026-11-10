@@ -1,0 +1,39 @@
+TITLE: Strategy Sessions with LEGO SERIOUS PLAY - TIPT
+DESCRIPTION: Most strategy sessions rely on conversation alone — but conversation only captures part of the picture. Some of the most important insights in a team are the
+OG:DESCRIPTION: Most strategy sessions rely on conversation alone — but conversation only captures part of the picture. Some of the most important insights in a team are the
+OG:IMAGE: https://tipt.com.au/wp-content/uploads/2026/05/Strategy-Sessions-with-LEGO-SERIOUS-PLAY.jpg
+IFRAME: https://www.googletagmanager.com/ns.html?id=GTM-TK8ZF65R
+---
+p: Training course
+h1: Strategy Sessions with LEGO® SERIOUS PLAY®
+h3: Course Description
+p: Most strategy sessions rely on conversation alone — but conversation only captures part of the picture. Some of the most important insights in a team are the ones that never get said out loud.
+p: LEGO® SERIOUS PLAY® changes that.
+p: This powerful facilitation method uses hands-on building to unlock deeper thinking, surface hidden insights, and create shared understanding across teams. Participants build models that represent ideas, challenges, opportunities, and future possibilities — making complex thinking visible, tangible, and easier to explore.
+p: Unlike traditional workshops or meetings where a few voices tend to dominate, LEGO® SERIOUS PLAY® ensures every voice is heard. It breaks down hierarchy, encourages equal participation, and turns abstract thinking into something concrete — helping teams move from discussion to decision with clarity and confidence.
+p: It creates a psychologically safe, structured process where all participants contribute equally — leading to richer insights, stronger engagement, and more meaningful outcomes.
+p: Teams move beyond surface-level conversation to explore what is really happening, what matters most, and what needs to change.
+h3: This Course Is Suitable For
+p: Leadership and executive teams, all employees and teams, Strategic planning and organisational direction, Everyone navigating change, growth, or uncertainty, Improving collaboration and shared understanding
+h3: After This Course You Will Be Able To
+li: Clearer thinking and stronger strategic direction
+li: Improved team alignment and communication
+li: Deeper engagement from all participants
+li: Honest conversations that lead to real insight
+li: Practical, co-created solutions to complex problems
+li: A memorable experience that teams actually enjoy and remember
+img: https://tipt.com.au/wp-content/uploads/2026/05/Strategy-Sessions-with-LEGO-SERIOUS-PLAY.jpg | alt=
+h4: Customised per need
+p: Course duration
+h4: In-person, Live-online
+p: Delivery options
+h3: Need This Course For Your Team?
+p: We can run a dedicated course for your team at a venue of your choosing, find out how…
+p: [Get Started](https://tipt.com.au/services/)
+p: Share This
+li: [
+li: Facebook
+p: ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fstrategy-sessions-with-lego-serious-play%2F&t=Strategy%20Sessions%20with%20LEGO%20SERIOUS%20PLAY)
+li: [
+li: LinkedIn
+p: ](http://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Ftipt.com.au%2Fcourses%2Fstrategy-sessions-with-lego-serious-play%2F&title=Strategy%20Sessions%20with%20LEGO%20SERIOUS%20PLAY)
