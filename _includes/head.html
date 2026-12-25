@@ -1,0 +1,25 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PRE-CUTOVER: remove the robots meta tag below at launch (see README "Cutover"). This is now the ONLY place it needs to be removed. -->
+<meta name="robots" content="noindex, nofollow">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.canonical | default: site.url | append: page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TIPT">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.canonical | default: site.url | append: page.url }}">
+<meta property="og:image" content="{{ page.og_image | default: '/images/og-default.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title }}">
+<meta name="twitter:description" content="{{ page.description }}">
+<meta name="twitter:image" content="{{ page.og_image | default: '/images/og-default.jpg' | absolute_url }}">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style-v7.css?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="/css/tipt.css?v={{ site.time | date: '%s' }}">
+{% if page.extra_head %}{{ page.extra_head }}{% endif %}

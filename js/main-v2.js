@@ -67,7 +67,8 @@
       'gen-z': "Gen Z (keynote)",
       'post-traumatic-growth': "Post-Traumatic Growth and Empowerment (keynote)",
       'grief-for-dummies': "Grief for Dummies (keynote)",
-      'trauma-informed-fish-philosophy': "Trauma-Informed Fish Philosophy (keynote)"
+      'trauma-informed-fish-philosophy': "Trauma-Informed Fish Philosophy (keynote)",
+      'the-space-we-create': "The SPACE We Create"
     };
 
     var topicField = document.getElementById('topic-field');

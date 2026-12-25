@@ -1,0 +1,28 @@
+title: TIPT
+description: Trauma Informed Practice Training
+url: https://tipt.com.au
+plugins: []
+
+# Jekyll already ignores any folder starting with "_" (that's why _export/ is
+# safe). These are extra just to be explicit and to keep local build tooling
+# out of the published site.
+exclude:
+  - _export
+  - .gem
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - redirects.csv
+  # downloads/ holds both public assets (brochures, quad chart, published papers — kept
+  # under clean slugified filenames) and Tanya's raw working files dropped in for Claude to
+  # process (briefs, mockups, draft photos). Only the former should ever be publicly served.
+  - "downloads/*.docx"
+  - "downloads/TIPT_Homepage_Design_Short.png"
+  - "downloads/Websie home page landing.jpeg"
+  - "downloads/fuck up speech.JPG"
+  - "downloads/TIPT Paper - Psychological Safety for the Resources Sector.pdf"
+  - "downloads/Behind the Complaint - Practice Insight Series 2 (Redesigned).pdf"
+  - "downloads/Emerging Themes From Australias Financial Frontline - Series 1 (Redesigned).pdf"
+
+# No markdown content in this repo; every page is plain HTML with Liquid.
+markdown: kramdown

@@ -21,7 +21,7 @@ class P(HTMLParser):
         else: s.stack.pop()
 pages = {}
 for dp, _, fs in os.walk(ROOT):
-    if '/.git' in dp or '/_export' in dp: continue
+    if '/.git' in dp or '/_export' in dp or '/_includes' in dp or '/_layouts' in dp or '/.gem' in dp or '/_site' in dp: continue
     for f in fs:
         if f.endswith('.html'):
             p = os.path.join(dp, f); x = P(); x.feed(open(p).read()); pages[p] = x
@@ -30,7 +30,7 @@ for p, x in pages.items():
     for r in x.refs:
         u = urlparse(r)
         if u.scheme or r.startswith(('mailto:', 'tel:')): continue
-        if p.endswith('404.html') and r.startswith('/'): tgt = os.path.join(ROOT, u.path.lstrip('/'))
+        if r.startswith('/'): tgt = os.path.join(ROOT, u.path.lstrip('/'))
         else: tgt = os.path.normpath(os.path.join(os.path.dirname(p), unquote(u.path))) if u.path else p
         if os.path.isdir(tgt): tgt = os.path.join(tgt, 'index.html')
         if not os.path.exists(tgt): print('BROKEN', p, r); bad += 1; continue

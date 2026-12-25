@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+{% include head.html %}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+{% include header.html %}
+
+<main id="main">
+{{ content }}
+</main>
+
+{% include footer.html %}
+
+<script src="/js/main-v2.js"></script>
+{% unless page.newsletter == false %}<script src="/js/mailchimp-signup-v2.js"></script>{% endunless %}
+</body>
+</html>
