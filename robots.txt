@@ -1,11 +1,5 @@
-# PRE-CUTOVER: block all crawling until tipt.com.au points at this site.
-# At cutover, replace this whole file with the "LIVE" block below (see README).
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /thank-you.html
 
-# LIVE (uncomment at cutover, delete the two lines above):
-# User-agent: *
-# Allow: /
-# Disallow: /thank-you.html
-#
-# Sitemap: https://tipt.com.au/sitemap.xml
+Sitemap: https://tipt.com.au/sitemap.xml
