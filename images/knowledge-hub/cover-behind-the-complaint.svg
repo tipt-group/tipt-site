@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Behind the Complaint</title>
+  <desc id="d3">TIPT Practice Insight Issue No. 2 cover graphic</desc>
+  <rect width="900" height="600" fill="#D06000"/>
+  <path d="M600 50 H840 a20 20 0 0 1 20 20 V520 a20 20 0 0 1 -20 20 H600 a20 20 0 0 1 -20 -20 V70 a20 20 0 0 1 20 -20 Z" fill="#ffffff" opacity="0.08"/>
+  <path d="M780 50 L840 110 H780 Z" fill="#ffffff" opacity="0.12"/>
+  <rect x="70" y="70" width="12" height="40" fill="#381559"/>
+  <rect x="90" y="70" width="12" height="40" fill="#00A8C0"/>
+  <rect x="110" y="70" width="12" height="40" fill="#E82878"/>
+  <text x="70" y="165" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="2" fill="#ffffff" opacity="0.8">TIPT</text>
+  <rect x="70" y="190" width="330" height="34" rx="17" fill="#ffffff" opacity="0.15"/>
+  <text x="87" y="213" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="0.5" fill="#ffffff">PRACTICE INSIGHT &#183; ISSUE NO. 2</text>
+  <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#ffffff" font-size="50">
+    <tspan x="70" y="330">Behind the</tspan>
+    <tspan x="70" y="395">Complaint</tspan>
+  </text>
+  <text x="70" y="480" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#ffffff" opacity="0.85">A TIPT Practice Insight</text>
+</svg>

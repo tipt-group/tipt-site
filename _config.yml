@@ -20,9 +20,15 @@ exclude:
   - "downloads/TIPT_Homepage_Design_Short.png"
   - "downloads/Websie home page landing.jpeg"
   - "downloads/fuck up speech.JPG"
+  - "downloads/pic with GG.JPG"
   - "downloads/TIPT Paper - Psychological Safety for the Resources Sector.pdf"
   - "downloads/Behind the Complaint - Practice Insight Series 2 (Redesigned).pdf"
   - "downloads/Emerging Themes From Australias Financial Frontline - Series 1 (Redesigned).pdf"
+  - "downloads/conference .JPG"
+  - "downloads/industry .jpg"
+  - "downloads/smiling people in backgorund.JPG"
+  - "downloads/solutions.jpg"
+  - "downloads/lego pic.jpg"
 
 # No markdown content in this repo; every page is plain HTML with Liquid.
 markdown: kramdown
