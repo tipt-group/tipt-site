@@ -17,7 +17,7 @@
     }
   }
 
-  form.addEventListener('submit', function (e) {
+  function onSubmit(e) {
     e.preventDefault();
     if (submitBtn) submitBtn.disabled = true;
 
@@ -33,17 +33,20 @@
       if (script.parentNode) script.parentNode.removeChild(script);
     }
 
-    function fail(message) {
+    // If the JSONP request is blocked (e.g. Firefox's tracking protection
+    // blocks list-manage.com) or never responds, fall back to a plain,
+    // full-page form submit. That's a normal top-level navigation rather
+    // than a background script/XHR request, so it isn't blocked the same
+    // way, and it still reaches Mailchimp successfully.
+    function fallbackToNativeSubmit() {
       if (settled) return;
       settled = true;
       cleanup();
-      showResponse(errorNote, message);
-      if (submitBtn) submitBtn.disabled = false;
+      form.removeEventListener('submit', onSubmit);
+      form.submit();
     }
 
-    var timeoutId = setTimeout(function () {
-      fail('Something went wrong submitting the form. Please try again, or email tanya@tipt.com.au directly.');
-    }, 10000);
+    var timeoutId = setTimeout(fallbackToNativeSubmit, 10000);
 
     window[callbackName] = function (data) {
       if (settled) return;
@@ -60,9 +63,9 @@
     };
 
     script.src = action + '&' + params.toString() + '&c=' + callbackName;
-    script.onerror = function () {
-      fail('Something went wrong submitting the form. Please try again, or email tanya@tipt.com.au directly.');
-    };
+    script.onerror = fallbackToNativeSubmit;
     document.body.appendChild(script);
-  });
+  }
+
+  form.addEventListener('submit', onSubmit);
 })();
