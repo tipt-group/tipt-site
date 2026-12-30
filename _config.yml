@@ -13,6 +13,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - redirects.csv
+  - redirects-cloudflare.csv
   # downloads/ holds both public assets (brochures, quad chart, published papers — kept
   # under clean slugified filenames) and Tanya's raw working files dropped in for Claude to
   # process (briefs, mockups, draft photos). Only the former should ever be publicly served.
